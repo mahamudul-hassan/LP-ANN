@@ -1,0 +1,22 @@
+# LP-ANN inverse optimization — runtime dependencies
+# Tested with Python 3.10–3.12
+
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+matplotlib>=3.7
+
+# JAX/Flax training engine
+jax>=0.4.20
+jaxlib>=0.4.20
+flax>=0.7.0
+optax>=0.1.7
+
+# Forward solvers
+PuLP>=2.7          # CBC backend — used by the small-scale (30-problem) benchmark
+highspy>=1.5.3     # HiGHS LP solver — used by the large-scale (9-problem) study
+
+# Optional: only needed if you re-enable the Pyomo cutting-plane path.
+# The cutting-plane baseline as shipped uses SciPy SLSQP + the same forward
+# solver, so Pyomo is NOT required to reproduce the paper.
+# pyomo>=6.6
