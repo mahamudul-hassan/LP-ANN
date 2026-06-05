@@ -169,9 +169,8 @@ deterministic reproduction.
 
 ```bibtex
 @article{siddique_lpann_2026,
-  title   = {A Linear-Programming Integrated Alternating Neural Network
-             Framework for Solving Inverse Optimization of Integer Programming
-             and Generalizing to Linear and Mixed-Integer Programming},
+  title   = {A Solver Integrated Alternating Neural Network
+             Framework for Solving Inverse Optimization Problems},
   author  = {Siddique, Mahamudul Hassan and Likhon, Minhaz Ahmed and
              Hasin, Ahsan Akhtar and Maruf, Iqbal Hossain},
   year    = {2026}
